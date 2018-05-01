@@ -1,7 +1,9 @@
 ### Checklist
 
-- [ ] Travis Test Passing
-- [ ] Regenerate README
-- [ ] EMR Yarn Connection
-- [ ] HDInsights Livy Connection
-- [ ] Databricks Gateway Connection
+- [ ] Travis test passing.
+- [ ] Regenerate README.
+- [ ] Add new feature articles for spark.rstudio.com
+- [ ] EMR yarn-client connection.
+- [ ] EMR yarn-cluster connection.
+- [ ] HDInsights Livy connection.
+- [ ] Databricks gateway connection
