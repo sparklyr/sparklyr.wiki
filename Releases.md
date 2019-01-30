@@ -6,4 +6,5 @@
 - [ ] EMR yarn-client connection.
 - [ ] EMR yarn-cluster connection.
 - [ ] HDInsights Livy connection.
-- [ ] Databricks gateway connection
+- [ ] Databricks gateway connection.
+- [ ] Update default Livy Jars in `livy_config()`.
