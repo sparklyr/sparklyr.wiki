@@ -7,11 +7,10 @@ First build,
 Second test,
 
 - [ ] Ensure Travis and AppVeyor tests are passing.
-- [ ] Regenerate README to validate main use casese.
-- [ ] Test EMR yarn-client connection.
-- [ ] Test EMR yarn-cluster connection.
-- [ ] Test HDInsights Livy connection.
-- [ ] Test Databricks gateway connection.
+- [ ] Regenerate `README.Rmd` to validate main use cases.
+- [ ] Test yarn-client and yarn-cluster connection in EMR or similar service.
+- [ ] Test Livy connection in HDInsights or similar service.
+- [ ] Test Databricks gateway connection in Databricks.
 
 Third, build official binary, test in CRAN and submit.
 - [ ] Build package locally running `R CMD build sparklyr`
