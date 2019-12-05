@@ -19,4 +19,4 @@ Third, build official binary, test in CRAN and submit.
 - [ ] Validate build with [win-builder.r-project.org](https://win-builder.r-project.org/). 
 - [ ] Submit to CRAN with [cran.r-project.org/submit.html](https://cran.r-project.org/submit.html).
 
-*Note:* Last step requires email confirmation from current maintainer. If maintainer needs to change at some point and the current maintainer is not available, we would need to ask by email to CRAN to update the maintainer. Ideally, if there is a maintainer change, the maintainer name should be change in a CRAN submission.
+**Note:** Last step requires email confirmation from current maintainer. If maintainer needs to change at some point and the current maintainer is not available, we would need to ask by email to CRAN to update the maintainer. Ideally, if there is a maintainer change, the maintainer name should be change in a CRAN submission.
