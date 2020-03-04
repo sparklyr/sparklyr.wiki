@@ -2,6 +2,7 @@
 
 First build,
 - [ ] Update versions in the `DESCRIPTION` file and `NEWS` file.
+- [ ] Make sure all contributions are documented in `NEWS` file.
 - [ ] Update default Livy Jars in `livy_config()`, see [livy_connection.R#L568](https://github.com/rstudio/sparklyr/blob/eba5d376f710251205623ca9b372aeb556edf573/R/livy_connection.R#L568)
 
 Second test,
