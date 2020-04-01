@@ -1,5 +1,8 @@
 ### Checklist
 
+Branch,
+- [ Create a `feature/sparklyr-x.y` branch and PR.
+
 First build,
 - [ ] Update versions in the `DESCRIPTION` file and `NEWS` file.
 - [ ] Make sure all contributions are documented in `NEWS` file.
