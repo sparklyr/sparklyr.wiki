@@ -1,22 +1,25 @@
-### Checklist
+## Checklist
 
-Branch,
+### Branch
 - [ ] Create a `feature/sparklyr-x.y` branch and PR.
 
-First build,
+### Build
 - [ ] Update versions in the `DESCRIPTION` file and `NEWS` file.
 - [ ] Make sure all contributions are documented in `NEWS` file.
 - [ ] Update default Livy Jars in `livy_config()`, see [livy_connection.R#L568](https://github.com/rstudio/sparklyr/blob/eba5d376f710251205623ca9b372aeb556edf573/R/livy_connection.R#L568)
 
-Second test,
-
+### Test
 - [ ] Ensure Travis and AppVeyor tests are passing.
 - [ ] Regenerate `README.Rmd` to validate main use cases.
 - [ ] Test yarn-client and yarn-cluster connection in EMR or similar service.
 - [ ] Test Livy connection in HDInsights or similar service.
 - [ ] Test Databricks gateway connection in Databricks.
 
-Third, build official binary, test in CRAN and submit.
+### LF-AI announcement
+- [ ] Prepare release announcement with summary/highlights of the release, link to release notes, and target release date and share with `jserafin@linuxfoundation.org`.
+
+### Release
+Build official binary, test in CRAN and submit.
 - [ ] Build package locally running `R CMD build sparklyr`
 - [ ] Check packages is ready for CRAN with `R CMD check --as-cran <sparklyr-package>`
 - [ ] Validate build with [win-builder.r-project.org](https://win-builder.r-project.org/). 
