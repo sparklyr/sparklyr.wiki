@@ -1,0 +1,2 @@
+- Cluster creation was a bit frustrating -- after configuring every parameter and clicking "create cluster", there was quite a bit of wait before an error message pops up saying "not enough cores in region X" or something to that effect :/ Wasted quite a bit of time on that one. Last time I checked, only some US East region(s) actually had enough cores. So, checking number of available cores per region in advance would save a lot of headache.
+- Everything after successful cluster creation appears to be straightforward.
