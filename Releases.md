@@ -11,7 +11,7 @@
 ### Test
 - [ ] Ensure Travis and AppVeyor tests are passing.
 - [ ] Regenerate `README.Rmd` to validate main use cases.
-- [ ] Test yarn-client and yarn-cluster connection in EMR or similar service.
+- [ ] Test yarn-client and yarn-cluster connection in EMR or similar service. Also, see https://github.com/sparklyr/sparklyr/wiki/Notes-on-EMR-for-n00bs
 - [ ] Test Livy connection in HDInsights or similar service.
 - [ ] Test Databricks gateway connection in Databricks.
 
