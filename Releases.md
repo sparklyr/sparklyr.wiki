@@ -13,7 +13,7 @@
 - [ ] Regenerate `README.Rmd` to validate main use cases.
 - [ ] Test yarn-client and yarn-cluster connection in EMR or similar service. Also, see https://github.com/sparklyr/sparklyr/wiki/Notes-on-EMR-for-n00bs
 - [ ] Test Livy connection in HDInsights or similar service.
-- [ ] Test Databricks gateway connection in Databricks.
+- [ ] Test Databricks gateway connection in Databricks. Also, see https://github.com/sparklyr/sparklyr/wiki/Notes-on-Databricks-for-n00bs
 
 ### LF-AI announcement
 - [ ] Prepare release announcement with summary/highlights of the release, link to release notes, and target release date and share with `jserafin@linuxfoundation.org`.
