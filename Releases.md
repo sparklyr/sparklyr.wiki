@@ -7,7 +7,7 @@
 - [ ] Update versions in the `DESCRIPTION` file and `NEWS` file.
 - [ ] Make sure all contributions are documented in `NEWS` file.
 - [ ] Update default Livy Jars in `livy_config()`, see [livy_connection.R#L568](https://github.com/rstudio/sparklyr/blob/eba5d376f710251205623ca9b372aeb556edf573/R/livy_connection.R#L568)
-- [ ] Re-generate docs/reference/*.html in the sparklyr repo using `pkgdown`, check in the changes, and follow instructions in https://github.com/rstudio/spark.rstudio.com to generate updated content about the release on spark.rstudio.com.
+- [ ] Re-generate docs/reference/*.html in the sparklyr repo using `pkgdown`, check in the changes, and then follow instructions in https://github.com/rstudio/spark.rstudio.com to generate updated content about the release on spark.rstudio.com.
 
 ### Test
 - [ ] Ensure Travis and AppVeyor tests are passing.
