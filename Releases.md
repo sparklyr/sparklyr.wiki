@@ -7,7 +7,7 @@ Sparklyr contributors: if you see 'git@github.com: Permission denied (publickey)
 
 ```
 git remote remove upstream
-git remote add upstream https://github.com/sparklyr/sparklyr.git   # avoid git://.../sparklyr.git
+git remote add upstream https://github.com/sparklyr/sparklyr.git   # avoid git://.../sparklyr.git, use https instead for 'upstream'
 mv ~/.ssh{,.old}   # make git not attempt to use any of your deployment keys while pushing -- there might be a better way of accomplishing this though but this would do
 git push -u upstream 'feature/sparklyr-x.y.z'  # will need to log in using your github username and password instead when pushing
 mv ~/.ssh{.old,}   # and then restore your ~/.ssh directory, obviously
