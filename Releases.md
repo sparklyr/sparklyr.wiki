@@ -3,6 +3,16 @@
 ### Branch
 - [ ] Create a `feature/sparklyr-x.y` branch and PR.
 
+Sparklyr contributors: if you see 'git@github.com: Permission denied (publickey).' or similar while trying to push your local branch to upstream, try the following workaround instead:
+
+```
+git remote remove upstream
+git remote add upstream https://github.com/sparklyr/sparklyr.git   # avoid git://.../sparklyr.git
+mv ~/.ssh{,.old}   # make git not attempt to use any of your deployment keys while pushing -- there might be a better way of accomplishing this though but this would do
+git push -u upstream 'feature/sparklyr-x.y.z'  # will need to log in using your github username and password instead when pushing
+mv ~/.ssh{.old,}   # and then restore your ~/.ssh directory, obviously
+```
+
 ### Build
 - [ ] Update versions in the `DESCRIPTION` file and `NEWS` file.
 - [ ] Make sure all contributions are documented in `NEWS` file.
