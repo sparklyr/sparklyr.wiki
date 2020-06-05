@@ -1,3 +1,12 @@
+## Installing Sparklyr dependencies locally
+
+```
+cd ~/sparklyr
+R
+> install.packages("devtools") # if you haven't done so already
+> devtools::install_deps(".")  # you will need those dependencies to debug & test sparklyr
+```
+
 ## Downloading correct versions of scalac
 
 I would run through those steps on Linux. Depending on your operating system, some of those steps may vary slightly.
