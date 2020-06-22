@@ -15,3 +15,9 @@ cd R-4.0.0
 make -j4
 sudo make install
 ```
+- Launching `livy-server`:
+```
+su - livy
+mkdir -p /var/log/livy2
+/usr/hdp/3.1.2.7-1/livy2/bin/livy-server start
+```
