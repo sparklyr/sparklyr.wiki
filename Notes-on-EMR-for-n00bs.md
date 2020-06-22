@@ -18,3 +18,4 @@ sc <- spark_connect(master = "yarn-cluster", config = config, spark_home = "/usr
 ```
 
 which is largely inspired by a long discussion in https://github.com/sparklyr/sparklyr/issues/1413 where a number of folks heroically jumped in to help others having config issues with cluster mode. Anyways, it was not exactly straightforward.
+- May need to make tez-related jar files and config files available in `/usr/lib/hadoop`, `/etc/hadoop/conf`, etc...
