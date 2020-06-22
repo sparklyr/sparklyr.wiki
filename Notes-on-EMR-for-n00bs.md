@@ -8,7 +8,7 @@
 Sys.setenv(SPARK_HOME="/usr/lib/spark")
 Sys.setenv(YARN_CONF_DIR="/etc/hadoop/conf")
 Sys.setenv(HADOOP_CONF_DIR="/etc/hadoop/conf")
-Sys.setenv(SPARK_CONF_DIR="/etc/spark2/conf")
+Sys.setenv(SPARK_CONF_DIR="/etc/spark/conf")  # or possibly /etc/spark2/conf
 
 config <- spark_config()
 config$`sparklyr.shell.deploy-mode` <- "cluster"
