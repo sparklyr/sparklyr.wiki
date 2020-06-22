@@ -15,6 +15,7 @@ cd R-4.0.0
 make -j4
 sudo make install
 ```
+- May need to first set `livy.server.csrf_protection.enabled` to `false` in `/etc/livy2/conf/livy.conf`
 - Launching `livy-server`:
 ```
 su - livy
