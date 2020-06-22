@@ -12,9 +12,11 @@ Sys.setenv(SPARK_CONF_DIR="/etc/spark/conf")  # or possibly /etc/spark2/conf
 
 config <- spark_config()
 config$`sparklyr.shell.deploy-mode` <- "cluster"
-config$`sparklyr.shell.files` <- "/etc/hive/conf/hive-site.xml"
+bundle <- spark_apply_bundle()
+config$`sparklyr.shell.files` <- c("/etc/hive/conf/hive-site.xml", bundle)
 
 sc <- spark_connect(master = "yarn-cluster", config = config, spark_home = "/usr/lib/spark")
+spark_apply(..., packages = bundle)
 ```
 
 which is largely inspired by a long discussion in https://github.com/sparklyr/sparklyr/issues/1413 where a number of folks heroically jumped in to help others having config issues with cluster mode. Anyways, it was not exactly straightforward.
