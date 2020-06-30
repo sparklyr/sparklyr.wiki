@@ -39,4 +39,4 @@ Build official binary, test in CRAN and submit.
 **Note:** Last step requires email confirmation from current maintainer. If maintainer needs to change at some point and the current maintainer is not available, we would need to ask by email to CRAN to update the maintainer. Ideally, if there is a maintainer change, the maintainer name should be change in a CRAN submission.
 
 ### Last Step
-Assuming CRAN submission is successful, then tag the commit of the release with "CRAN v<major>.<minor>.<patch>" and update https://github.com/sparklyr/sparklyr/releases with the tag.
+Assuming CRAN submission is successful, then tag the commit of the release with `"CRAN v<major>.<minor>.<patch>"` and update https://github.com/sparklyr/sparklyr/releases with the tag.
