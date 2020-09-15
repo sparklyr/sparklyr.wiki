@@ -22,9 +22,9 @@ mv ~/.ssh{.old,}   # and then restore your ~/.ssh directory, obviously
 ### Test
 - [ ] Ensure Travis and AppVeyor tests are passing.
 - [ ] Regenerate `README.Rmd` to validate main use cases using `rmarkdown`.
-- [ ] Test yarn-client and yarn-cluster connection in EMR or similar service. Also, see https://github.com/sparklyr/sparklyr/wiki/Notes-on-EMR-for-n00bs
-- [ ] Test Livy connection in HDInsights or similar service. See https://github.com/sparklyr/sparklyr/wiki/Notes-on-HDInsights-for-n00bs
-- [ ] Test Databricks gateway connection in Databricks. Also, see https://github.com/sparklyr/sparklyr/wiki/Notes-on-Databricks-for-n00bs
+- [ ] Test yarn-client and yarn-cluster connection in EMR or similar service. Also, see https://github.com/sparklyr/sparklyr/wiki/EMR
+- [ ] Test Livy connection in HDInsights or similar service. See https://github.com/sparklyr/sparklyr/wiki/HDInsights
+- [ ] Test Databricks gateway connection in Databricks. Also, see https://github.com/sparklyr/sparklyr/wiki/Databricks
 
 ### LF-AI announcement
 - [ ] Prepare release announcement with summary/highlights of the release, link to release notes, and target release date and share with `jserafin@linuxfoundation.org`.
