@@ -9,3 +9,5 @@
     `Rscript -e 'pkgdown::build_site()'  # everything that is not docs/reference/*.html will be ignored, see .gitignore`
 
 - What to do if you see `x [ENOENT] Failed to remove '/tmp/RtmpqCYhgl/file170415d6aac9.html': no such file or directory` or similar mumble jumbles and nothing is working: check whether you have an up-to-date and working [pandoc](https://pandoc.org) installation in your system, or any other run-time dependency of pkgdown being missing. It's a shame that some of those error messages are far from being self-explanatory at the moment :/
+- Update `_pkgdown.yml` to specify which sections to place the newly created topics from the previous step
+- Finally, sync the updates to https://github.com/rstudio/spark.rstudio.com, using instructions in https://github.com/rstudio/spark.rstudio.com#instructions
