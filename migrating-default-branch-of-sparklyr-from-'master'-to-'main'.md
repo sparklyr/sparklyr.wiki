@@ -1,0 +1,3 @@
+- Please be aware from now on pull requests created on GitHub will be compared with the 'main' branch of sparklyr repo by default, not 'master'
+- sparklyr maintainer will ensure all accepted pull requests will be merged to the 'main' branch moving forward
+- More guidance about this migration is available at https://github.com/github/renaming
