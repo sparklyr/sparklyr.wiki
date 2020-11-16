@@ -1,5 +1,9 @@
 ## Checklist
 
+### Available Spark versions
+- [ ] Check list of known Spark versions in inst/extdata/versions.json is up-to-date
+(NOTE: this is not really release-specific and should really be done every once in a while. Also, because by default, the main branch of sparklyr is used as the source-of-truth, this can be updated after a sparklyr release as well.)
+
 ### Branch
 - [ ] Create a `feature/sparklyr-x.y` branch and PR.
 
