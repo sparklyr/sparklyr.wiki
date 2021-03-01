@@ -2,6 +2,11 @@
 - Changes to the security group apparently takes effect immediately without needing to bounce any of the EC2 instances. Awesome!
 - At least one of the driver or worker nodes need to have more than 4 GB of memory to run Spark, YARN, etc while still having sufficient amount of free memory to install sparklyr dependencies.
 - May need to install system dependencies such as {libcurl4-openssl,libssl,libxml2}-dev before all sparklyr dependencies could be installed.
+- Connecting to Spark in YARN-client mode is fairly simple:
+```
+library(sparklyr)
+sc <- spark_connect(master = "yarn", spark_home = "/usr/lib/spark")
+``` 
 - Fun with `spark_connect(method = "yarn-cluster")`: some extra configuration is needed for the cluster mode to work apparently. The one that ended up working for me (as of 04/06/2020) on a standard EMR cluster is the following:
 
 ```
