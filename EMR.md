@@ -7,7 +7,7 @@
 library(sparklyr)
 sc <- spark_connect(master = "yarn", spark_home = "/usr/lib/spark")
 ``` 
-- Fun with `spark_connect(method = "yarn-cluster")`: some extra configuration is needed for the cluster mode to work apparently. The one that ended up working for me (as of 04/06/2020) on a standard EMR cluster is the following:
+- Connecting to Spark in YARN-cluster mode is slightly less simple: some extra configuration is needed for the cluster mode to work apparently. The one that ended up working for me (as of 04/06/2020) on a standard EMR cluster is the following:
 
 ```
 Sys.setenv(SPARK_HOME="/usr/lib/spark")
